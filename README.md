@@ -60,7 +60,7 @@ To get started with Tekton Custom Task, ensure you have Kubernetes and Tekton Pi
     ```bash
     helm search repo epamedp/tekton-custom-task -l
     NAME                           CHART VERSION   APP VERSION     DESCRIPTION
-    epamedp/tekton-custom-task      0.1.0          0.1.0          A Helm chart for Tekton Custom Tasks
+    epamedp/tekton-custom-task      0.3.0          0.3.0          A Helm chart for Tekton Custom Tasks
     ```
 
     _**NOTE:** It is highly recommended to use the latest released version._
