@@ -3,7 +3,7 @@
 
 
 <a name="v0.3.0"></a>
-## v0.3.0 - 2026-12-01
+## v0.3.0 - 2026-12-17
 ### Features
 
 - Extend ApprovalTask with approval details
@@ -11,6 +11,7 @@
 
 ### Bug Fixes
 
+- Create the GitHub release with write permission and align GitHub Actions
 - Retry signature and Rekor lookups in the release workflow
 - Bump golang.org/x/net to v0.62.0
 - repair make bundle and refresh generated manifests
