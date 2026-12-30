@@ -2,6 +2,7 @@ package v1alpha1
 
 import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
+	"k8s.io/apimachinery/pkg/runtime"
 )
 
 const (
@@ -79,5 +80,8 @@ type ApprovalTaskList struct {
 }
 
 func init() {
-	SchemeBuilder.Register(&ApprovalTask{}, &ApprovalTaskList{})
+	SchemeBuilder.Register(func(s *runtime.Scheme) error {
+		s.AddKnownTypes(GroupVersion, &ApprovalTask{}, &ApprovalTaskList{})
+		return nil
+	})
 }

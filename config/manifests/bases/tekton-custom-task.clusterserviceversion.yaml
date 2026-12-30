@@ -244,7 +244,7 @@ spec:
   - email: SupportEPMD-EDP@epam.com
     name: epmd-edp
   maturity: alpha
-  minKubeVersion: 1.23.0
+  minKubeVersion: 1.34.0
   provider:
     name: KubeRocketCI
     url: https://docs.kuberocketci.io
